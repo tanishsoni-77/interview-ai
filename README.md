@@ -14,7 +14,7 @@ A Full Stack GenAI-powered Job Interview Preparation Platform that analyzes your
 - 💬 **Personalized Interview Questions** — technical, behavioral, and resume-based questions with model answers
 - 🗺️ **Interview Roadmap** — a tailored preparation plan based on skill gaps
 - 📑 **ATS-Optimized Resume Generation** — get a resume tailored to pass ATS filters
-- 🖨️ **Resume PDF Generation** — download your ATS-Optimized Resume as PDF
+
 
 ---
 
